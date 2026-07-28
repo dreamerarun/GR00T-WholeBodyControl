@@ -1,0 +1,12 @@
+.venv_isaaclab/
+sonic_release/
+sample_data/
+*.pt
+*.tar.gz
+__pycache__/
+*.pyc
+.vscode/
+motionbricks/out/
+*.ckpt
+*.mp4
+*.npy
